@@ -1,0 +1,5 @@
+cd ~/ps4linux
+L=$(curl -s https://api.github.com/repos/ps4-linux/ps4-linux-loader/releases/latest | grep -o 'https://[^"]*/releases/download/[^"]*')
+echo "$L"
+u=$(echo "$L" | grep -i 1024 | grep -i 'elf$' | head -1)
+[ -n "$u" ] && curl -fL -o official-1024.elf "$u" && ls -l official-1024.elf && echo OK
