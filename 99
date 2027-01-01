@@ -1,0 +1,1 @@
+ps -C xz -o pid,time,%cpu,cmd
