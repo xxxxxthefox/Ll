@@ -1,0 +1,1 @@
+f=$(find ~ -name 'ps4linux*.sh' -print -quit); if [ -n "$f" ]; then bash "$f" --check; else echo "الملف ما تحمل"; fi
