@@ -1,1 +1,1 @@
-ps -C xz -o pid,time,%cpu,cmd
+bash "$(find ~ -name 'ps4linux*.sh' -print -quit)" /dev/sdb
